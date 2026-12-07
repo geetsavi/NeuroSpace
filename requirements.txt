@@ -1,0 +1,9 @@
+# EEG Signal Analysis Dependencies
+
+numpy
+pandas
+matplotlib
+scikit-learn
+mne
+qiskit
+qiskit-machine-learning
